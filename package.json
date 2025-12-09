@@ -1,0 +1,47 @@
+{
+  "name": "linea-crypto-agent",
+  "version": "1.0.0",
+  "description": "AI agent for fetching LINEA cryptocurrency price information using Claude Agent SDK",
+  "main": "linea-agent.ts",
+  "license": "MIT",
+  "scripts": {
+    "start": "concurrently \"yarn server\" \"yarn dev\" --names \"API,WEB\" --prefix-colors \"cyan,magenta\"",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "nodemon --watch server.ts --exec ts-node server.ts",
+    "server:start": "ts-node server.ts",
+    "cli": "ts-node linea-agent.ts",
+    "examples": "ts-node examples.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.1.62",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.10.2",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.2",
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.7"
+  },
+  "keywords": [
+    "claude",
+    "ai-agent",
+    "cryptocurrency",
+    "linea",
+    "crypto-price",
+    "anthropic"
+  ]
+}
